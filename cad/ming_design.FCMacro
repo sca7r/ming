@@ -1,3 +1,4 @@
-# Ming = Zing's body with socket arms. Builds ming.FCStd, ming_report.txt, sim/ming.xml from zing_design.FCMacro.
+# Ming = Zing's body with socket arms. Runs zing_design.FCMacro (single source of truth) with ROBOT = "ming".
+import os
 ROBOT = "ming"
-exec(open(r"D:\Projects\zing\zing_design.FCMacro").read())
+exec(open(r"D:\Projects\zing\zing_design.FCMacro" if os.name == "nt" else os.path.expanduser("~/dev/src/zing/cad/zing_design.FCMacro")).read())
