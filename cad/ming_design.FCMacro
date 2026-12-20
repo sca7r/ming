@@ -1,0 +1,3 @@
+# Ming = Zing's body with socket arms. Builds ming.FCStd, ming_report.txt, sim/ming.xml from zing_design.FCMacro.
+ROBOT = "ming"
+exec(open(r"D:\Projects\zing\zing_design.FCMacro").read())

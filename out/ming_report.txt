@@ -1,0 +1,66 @@
+MING DESIGN PASS REPORT  (mm, deg)
+[pads open] closest: DrumUpper 1.0 at q=-190; floor 66.6 at q=-90  PASS
+   HipTube 1.0, DrumUpper 1.0, DrumLower 1.0, LegClamp_L 3.7, LegClamp_R 3.7, Leg_L 7.5, Leg_R 7.5, WheelMount_L 33.4, WheelMount_R 33.4, Wheel_L 67.2, Wheel_R 67.2, Tread_L 67.2, Tread_R 67.2, Fairing_L 2.5, Fairing_R 2.5, HubCap_L 37.5, HubCap_R 37.5, HallPost 1.5, CliffToF_L 43.3, CliffToF_R 43.3
+[pads closed] closest: DrumUpper 1.0 at q=-190; floor 66.6 at q=-90  PASS
+   HipTube 1.0, DrumUpper 1.0, DrumLower 1.0, LegClamp_L 3.7, LegClamp_R 3.7, Leg_L 7.5, Leg_R 7.5, WheelMount_L 68.4, WheelMount_R 68.4, Wheel_L 102.2, Wheel_R 102.2, Tread_L 102.2, Tread_R 102.2, Fairing_L 2.5, Fairing_R 2.5, HubCap_L 37.5, HubCap_R 37.5, HallPost 1.5, CliffToF_L 78.2, CliffToF_R 78.2
+[holding box] closest: DrumUpper 1.0 at q=-190; floor 28.3 at q=-100  PASS
+   HipTube 1.0, DrumUpper 1.0, DrumLower 1.0, LegClamp_L 3.7, LegClamp_R 3.7, Leg_L 7.5, Leg_R 7.5, WheelMount_L 33.4, WheelMount_R 33.4, Wheel_L 67.2, Wheel_R 67.2, Tread_L 67.2, Tread_R 67.2, Fairing_L 2.5, Fairing_R 2.5, HubCap_L 37.5, HubCap_R 37.5, HallPost 1.5, CliffToF_L 43.3, CliffToF_R 43.3
+SWING -190..+190: PASS
+q=-90: skid->floor 68.5 (~38), box->floor 34.5 (~30)
+yoke between plates min radius (pad 35): 75.5 >=75 PASS
+yoke between plates min radius (pad 70): 75.5 >=75 PASS
+drum contents inside rounded-square inner wall (1 mm margin): PASS []; furthest corner r=59.1
+drum outer corner radius 63.94 <= 70 PASS
+arm reach 356.6 <= 382 PASS
+dock (hips 712 apart, Zing pads 60, Ming docks at 66 then closes to 60):
+   insert path clear 0.0 mm3 PASS | lock slide clear 0.0 mm3 PASS
+   pull-apart blocked 9 mm3 PASS | over-slide blocked 93 mm3 PASS (mirror joint blocks the other way)
+   pin hook 3.7 mm, capture +/-3 mm
+parked: hip 337.9, tip gap 27.4, pad gap 25.0 (~25); park_arm for tip contact 18.6
+height at q=45: 691 (target ~700)
+floating parts (touch nothing): none PASS
+
+MASS (g)
+  DrumUpper           188  (solid)
+  DrumLower           190  (solid)
+  SwingPinion_L         8  (solid)
+  SwingPinion_R         8  (solid)
+  LegClamp_L          100  (solid)
+  LegClamp_R          100  (solid)
+  WheelMount_L         29
+  WheelMount_R         29
+  Tread_L              60  (solid)
+  Tread_R              60  (solid)
+  Fairing_L           158  (solid)
+  Fairing_R           158  (solid)
+  HubCap_L              2  (solid)
+  HubCap_R              2  (solid)
+  ElecTray             22
+  BatteryCradle        15
+  YokePlate_L          20
+  YokePlate_R          20
+  Gear36_L             24  (solid)
+  Gear36_R             24  (solid)
+  YokeCap_L            20  (solid)
+  YokeCap_R            20  (solid)
+  YokeBridgeTop        22  (solid)
+  YokeBridgeBot        22  (solid)
+  CentreBracket        39
+  SqueezePinion         5  (solid)
+  ToFMount              6
+  Carriage_L           23
+  Carriage_R           23
+  Beam_L              137  (solid)
+  Beam_R              137  (solid)
+  PadPlate_L           19  (solid)
+  PadPlate_R           19  (solid)
+  Rack_L                9  (solid)
+  Rack_R                9  (solid)
+  PadSkin_L             7  (solid)
+  PadSkin_R             7  (solid)
+  HallPost              0
+  CliffMount_L          1
+  CliffMount_R          1
+cables modelled: 15 runs
+printed 1745 | aluminium 476 | steel 197 | bought 2159
+TOTAL 4578 g  (< 4400) FAIL
