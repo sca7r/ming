@@ -15,11 +15,28 @@ Body, wheels, sensors and computers are the same. Only the ends of the arms diff
 | | Zing | Ming |
 |---|---|---|
 | End of the arms | a flat metal tongue with a pin through it | a socket the tongue slides into |
-| When locking | holds still | squeezes its arms 6 mm, so that the pins hook behind the sockets |
+| When locking | holds still | closes its arms by 5 mm, so that the sockets hook behind the pins |
 | When joined | leads | follows |
 | Weight | 5.69 kg | 5.65 kg |
 
 Locked together, the two are [Mingle](https://github.com/sca7r/mingle): one robot on four wheels that carries up to 7 kg. The lock needs no extra motor. Ming closes it with the same servo that grips a box.
+
+## How the socket works
+
+The socket has to do two opposite things: let the tongue in easily, and then hold it without play.
+
+- **Getting in.** The mouth is 12.6 mm wide and the tongue 6 mm thick. The edges of the mouth are slanted, so the tongue may arrive up to 3 mm off and still slides in.
+- **Holding.** Ming closes its arms by 5 mm on each side. That pushes the socket sideways over a 4 mm steel pin in the tongue, and the pin then sits 3.7 mm behind the socket's edge. Pulling the robots apart presses the pin against that edge.
+- **Not slipping sideways.** The left and the right arm close towards each other. Whatever would free one side presses the other one tighter.
+- **Letting go.** Ming opens its arms by the same 5 mm, and the robots drive apart. Zing's arms don't have to move.
+
+The [lock's description](https://github.com/sca7r/mingle/blob/main/docs/lock.md) has the sizes and the checks. The socket is meant to be printed in PETG and still needs a load test.
+
+## Software
+
+Ming runs the same programs as Zing: balance, map, route and gripping are described in [Zing's README](https://github.com/sca7r/Zing#system-architecture). When the two lock, the program is the same as well. Each robot only knows which kind it is, tongue or socket, and that decides who squeezes and who leads.
+
+One set of programs for both means that a fix for one is a fix for the other. The tests run on both models, because their weights differ by 45 g.
 
 ## Try it
 
