@@ -21,6 +21,15 @@ Body, wheels, sensors and computers are the same. Only the ends of the arms diff
 
 Locked together, the two are [Mingle](https://github.com/sca7r/mingle): one robot on four wheels that carries up to 7 kg. The lock needs no extra motor. Ming closes it with the same servo that grips a box.
 
+## Who is steering?
+
+Nobody, and certainly not Zing. Ming has its own sensors, its own computer and its own route:
+
+- **Which box?** The two tell each other by radio how long they would need. The faster one goes, brother or not.
+- **Which way?** Ming works out where it is and plans its own route around people. Nobody warns it about them.
+- **Who goes first?** When the two meet in an aisle, the one with a box does. The other one makes room.
+- **And when locked?** Then Zing plans the route for both and Ming follows. No complaints so far.
+
 ## How the socket works
 
 The socket has to do two opposite things: let the tongue in easily, and then hold it without play.
