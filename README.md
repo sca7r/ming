@@ -4,7 +4,10 @@ Ming is the sister robot of [Zing](https://github.com/sca7r/Zing). It balances o
 
 **[See both at work in your browser](https://sca7r.github.io/mingle/)**
 
-<img src="out/ming_iso.png" alt="Ming with its arms stretched forward" width="420">
+<p align="center">
+  <img src="out/ming.webp" alt="Ming on its two wheels, holding a box between its arms" width="49%">
+  <img src="out/ming_back.webp" alt="Ming from behind" width="49%">
+</p>
 
 Like Zing, it is designed in FreeCAD and runs in the MuJoCo simulator. It has not been built yet.
 
